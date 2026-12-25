@@ -1,5 +1,7 @@
 # Gradient flow for deep factored scalar linear attention learns multi-step gradient descent
 
+Zenodo: [doi:10.5281/zenodo.24245275](https://doi.org/10.5281/zenodo.24245275) (all versions).
+
 Yitzchak Shmalo
 
 The paper treats in-context learning of scalar linear regression by L untied linear-attention layers, each with a
