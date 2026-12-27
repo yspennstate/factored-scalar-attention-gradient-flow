@@ -1,5 +1,7 @@
 # Gradient flow for deep factored scalar linear attention learns multi-step gradient descent
 
+[Paper (PDF)](paper/main.pdf)
+
 Zenodo: [doi:10.5281/zenodo.24245275](https://doi.org/10.5281/zenodo.24245275) (all versions).
 
 Yitzchak Shmalo
